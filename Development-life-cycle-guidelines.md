@@ -1,4 +1,4 @@
-This wikipage is intended to provide guidelines on how to adequately proceed with either an implementation or modification of a module for Visminer Dashboard.
+This wikipage is intended to provide guidelines on how to adequately proceed with implementing modules for Visminer Dashboard.
 
 Once you have decided to engage in developing, please, make sure that:
 
@@ -8,6 +8,14 @@ Once you have decided to engage in developing, please, make sure that:
 
 3. After running all tests, you will require a pull-request to merge the resulting code with the "master" branch. One important step is to provide a very detailed description of your implementation, so that code peer reviewers can be fully instructed about what you have done. You will **NEVER** push code to "master" branch directly;
 
-4. Even if you have been given rights to merge pulls, you will invite a reviewer to evaluate your implementation, _i.e._, do NOT merge your own pulls, a code reviewer will lay fresh eyes on your code and possibly spot flaws and propose improvements; 
+4. Even if you have been given rights to merge pulls, you will invite a reviewer to evaluate your implementation, _i.e._, do **NOT** merge your own pulls. A code reviewer will lay fresh eyes on your code and possibly spot flaws and propose improvements; 
 
-5.  
+5. Once the reviewer has provided his feedback by either accepting or rejecting your pull, you will close both your branch and pull-request. Either the reviewer or you can merge the branch.
+
+We also would like to state that:
+
+1. A richly detailed log about the rejection/acceptance of the pull must be provided for historical purpose;
+
+2.  
+
+you may reuse your branch to adapt  
