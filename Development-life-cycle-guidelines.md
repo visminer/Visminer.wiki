@@ -14,7 +14,7 @@ Once you have decided to engage in developing, please, make sure that:
 
 6. If the pull is accepted, either you or the reviewer can merge the branch;
 
-7. You will send a message to the members of Softvis group to inform about the additions/modifications implemented by you.
+7. You will send a message to the members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
 
 We also would like to state that:
 
