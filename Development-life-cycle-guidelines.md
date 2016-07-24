@@ -14,8 +14,6 @@ Once you have decided to engage in developing, please, make sure that:
 
 We also would like to state that:
 
-1. A richly detailed log about the rejection/acceptance of the pull must be provided for historical purpose;
+1. A richly detailed log about the rejection/acceptance of the pull must be provided for historical purpose. GITHUB enables the addition of follow-ups to pull-requests;
 
-2.  
-
-you may reuse your branch to adapt  
+2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing the pull-request.
