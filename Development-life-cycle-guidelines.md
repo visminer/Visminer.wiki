@@ -10,7 +10,11 @@ Once you have decided to engage in developing, please, make sure that:
 
 4. Even if you have been given rights to merge pulls, you will invite a reviewer to evaluate your implementation, _i.e._, do **NOT** merge your own pulls. A code reviewer will lay fresh eyes on your code and possibly spot flaws and propose improvements; 
 
-5. Once the reviewer has provided his feedback by either accepting or rejecting your pull, you will close both your branch and pull-request. Either the reviewer or you can merge the branch.
+5. Once the reviewer has provided his feedback by either accepting or rejecting your pull, you will close both your branch and pull-request;
+
+6. If the pull is accepted, either you or the reviewer can merge the branch;
+
+7. You will send a message to the members of Softvis group to inform about the additions/modifications implemented by you.
 
 We also would like to state that:
 
