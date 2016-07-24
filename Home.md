@@ -6,5 +6,6 @@ the comprehension and evolution of information systems.
 Presently, there is only one perspective (VisminerTD) implemented on the Visminer project. However, other perspectives are being built and they will be available as soon as possible.
 
 * [Wiki] (https://github.com/visminer/Visminer/wiki)
-* [Installation Guide] (https://github.com/visminer/Visminer/wiki/Installation-Guide)
+* [Installation Guidelines] (https://github.com/visminer/Visminer/wiki/Installation-Guide)
+* [Development Guidelines] (https://github.com/visminer/Visminer/wiki/Development-life-cycle-guidelines)
 * [The VisminerTD Perspective \(Demo Video\)] (https://www.youtube.com/watch?v=9qOBU6hxNmk)
