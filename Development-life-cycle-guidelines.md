@@ -6,6 +6,8 @@ Once you have decided to engage in developing, please, make sure that:
 
 2. Once you get your coding done, you will run testing steps to guarantee that requirements of functionality (does your implementation fulfills its intended purpose?) and quality (does your implementation causes other modules/functionalities to crash?) are met;  
 
-3. After running all tests, you will require a pull-request to merge the resulting code with the "master" branch. One important step is to provide a very detailed description of your implementation, so that a code peer reviewer can be fully instructed about what you have done. You will **NEVER** push code to "master" branch directly;
+3. After running all tests, you will require a pull-request to merge the resulting code with the "master" branch. One important step is to provide a very detailed description of your implementation, so that code peer reviewers can be fully instructed about what you have done. You will **NEVER** push code to "master" branch directly;
 
-4. 
+4. Even if you have been given rights to merge pulls, you will invite a reviewer to evaluate your implementation, _i.e._, do NOT merge your own pulls, a code reviewer will lay fresh eyes on your code and possibly spot flaws and propose improvements; 
+
+5.  
