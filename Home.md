@@ -8,4 +8,5 @@ Presently, there is only one perspective (VisminerTD) implemented on the Vismine
 * [Wiki] (https://github.com/visminer/Visminer/wiki)
 * [Installation Guidelines] (https://github.com/visminer/Visminer/wiki/Installation-Guide)
 * [Development Guidelines] (https://github.com/visminer/RepositoryMiner/wiki/Development-Life-Cycle-Guidelines)
+* [Code commenting Guidelines] (https://github.com/visminer/RepositoryMiner/wiki/Code-Commenting-Guidelines)
 * [The VisminerTD Perspective \(Demo Video\)] (https://www.youtube.com/watch?v=9qOBU6hxNmk)
